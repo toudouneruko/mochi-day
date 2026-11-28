@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mochi Day · 糯糯日</title>
+<style>
+:root{--bg:#fff8f4;--card:#fff;--ink:#51444b;--muted:#9b8791;--pink:#f4b9cb;--rose:#e889aa;--peach:#ffe0d1;--lav:#e9ddfa;--mint:#d9f0e5;--yellow:#fff0bd;--line:#f2e5e7;--shadow:0 12px 32px rgba(168,111,133,.10)}
+*{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}body{margin:0;background:radial-gradient(circle at 8% 5%,#fff0f4 0,transparent 30%),radial-gradient(circle at 95% 12%,#fff2dc 0,transparent 26%),var(--bg);font-family:ui-rounded,"SF Pro Rounded","Nunce",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
+button,input{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:1100px;margin:auto;padding:24px 18px 50px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:24px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:17px;background:linear-gradient(135deg,#ffcbd9,#ffdfbf);display:grid;place-items:center;font-size:25px;box-shadow:var(--shadow)}.logo img{width:100%;height:100%;object-fit:cover;object-position:center}.logo{width:48px;height:48px;border-radius:17px;overflow:hidden;flex:0 0 48px;box-shadow:var(--shadow)}.logo img{display:block;width:100%;height:100%;object-fit:cover}.hero-photo{width:180px;height:128px;flex:0 0 180px;border-radius:20px;overflow:hidden;border:4px solid rgba(255,255,255,.65);box-shadow:0 8px 22px rgba(183,126,136,.25)}.hero-photo img{display:block;width:100%;height:100%;max-width:100%;object-fit:cover;object-position:center}.wrap{width:100%;min-width:0}img{max-width:100%}h1{font-size:23px;margin:0;letter-spacing:.2px}.subtitle{color:var(--muted);font-size:13px;margin-top:3px}.datepill{background:#fff;border:1px solid var(--line);border-radius:99px;padding:10px 14px;color:var(--muted);font-size:13px}
+.hero{background:linear-gradient(120deg,#fbd9e4,#ffe7d5 58%,#fff0c9);border-radius:26px;padding:25px 28px;display:flex;justify-content:space-between;align-items:center;gap:18px;box-shadow:var(--shadow);margin-bottom:20px}.hero h2{margin:0 0 8px;font-size:24px}.hero p{margin:0;color:#806c75}.heroemoji{font-size:62px;filter:drop-shadow(0 6px 6px #cda6ad55)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}.stat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:15px 17px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:22px;margin-top:5px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 15px}.tab{background:#fff;border:1px solid var(--line);padding:10px 14px;border-radius:99px;color:var(--muted);font-weight:650}.tab.active{background:#f5bfd0;border-color:#f5bfd0;color:#704e5c}
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--shadow);min-height:310px}.panelhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}.panelhead h3{margin:0;font-size:18px}.hint{font-size:12px;color:var(--muted)}
+.addrow{display:flex;gap:8px;margin-bottom:14px}.addrow input,.formrow input{min-width:0;flex:1;border:1px solid var(--line);background:#fffaf9;border-radius:13px;padding:11px 12px;outline:none;color:var(--ink)}input:focus{border-color:#e9a9bf;box-shadow:0 0 0 3px #f8dbe5}
+.primary{background:#e992b1;color:#fff;border-radius:13px;padding:11px 15px;font-weight:700}.primary:hover{filter:brightness(.97)}.soft{background:#fff1f5;color:#a55d7a;border-radius:11px;padding:8px 11px}.list{display:grid;gap:8px}.item{display:flex;align-items:center;gap:10px;background:#fffaf9;border:1px solid #f7ecee;border-radius:14px;padding:11px 12px}.item input[type=checkbox]{accent-color:#e992b1;width:17px;height:17px}.item .txt{flex:1;overflow-wrap:anywhere}.item.done .txt{text-decoration:line-through;color:#b9aab0}.del{background:transparent;color:#c3aab4;font-size:18px;padding:2px 7px}.empty{padding:25px;text-align:center;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.mini{border:1px solid var(--line);border-radius:17px;padding:15px;background:#fffaf9}.mini:nth-child(3n+1){background:#fff8fb}.mini:nth-child(3n+2){background:#fffaf2}.mini h4{margin:0 0 8px}.mini .big{font-size:26px;font-weight:800;color:#bd7592}.formrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:13px}.formrow input{flex:1 1 130px}.count{font-size:30px;font-weight:800;color:#c77796;margin:6px 0}.habit{display:flex;align-items:center;justify-content:space-between;gap:12px}.habit .streak{color:var(--muted);font-size:12px}.habit button{background:#e5f4ec;color:#5c9077;border-radius:11px;padding:8px 12px;font-weight:700}.habit button.checked{background:#f5d3df;color:#985d75}
+.budgettotal{background:linear-gradient(120deg,#dff2e8,#f4e6fa);border-radius:18px;padding:17px;margin-bottom:13px}.budgettotal small{color:#68877b}.budgettotal strong{font-size:27px;display:block;margin-top:4px}.expense{display:flex;justify-content:space-between;align-items:center;padding:11px;border-bottom:1px solid var(--line)}.expense:last-child{border:0}.expense span:first-child{color:var(--muted)}.foot{text-align:center;color:#b69da8;font-size:12px;margin-top:20px}
+@media(max-width:650px){.wrap{padding:16px 12px 30px}.hero-photo{width:112px;height:92px;flex:0 0 112px}.hero{min-width:0}.hero>div:first-child{min-width:0}.hero h2{overflow-wrap:anywhere}.hero{padding:20px}.hero h2{font-size:20px}.hero-photo{width:132px;height:110px;flex-basis:132px}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:19px}.panel{padding:15px}.top{align-items:flex-start}.datepill{font-size:11px;padding:8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand"><div class="logo"><img src="https://images.pexels.com/photos/5985438/pexels-photo-5985438.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="春日兔兔"></div><div><h1>Mochi Day</h1><div class="subtitle">糯糯日 · 把生活过得软乎乎</div></div></div><div class="datepill" id="today"></div></header>
+<section class="hero"><div><h2>今天也慢慢来，已经很棒啦 ✨</h2><p>给生活一点点秩序，也给自己一点点温柔。</p></div><div class="hero-photo"><img src="https://images.pexels.com/photos/5985438/pexels-photo-5985438.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="兔子藏在春日花丛中"></div></section>
+<section class="stats"><div class="stat"><small>今日完成</small><strong id="taskStat">0 / 0</strong></div><div class="stat"><small>习惯打卡</small><strong id="habitStat">0 / 0</strong></div><div class="stat"><small>今日花费</small><strong id="spendStat">$0.00</strong></div></section>
+<nav class="tabs"><button class="tab active" data-tab="todo">待办 · Tasks</button><button class="tab" data-tab="countdown">倒数日 · Dates</button><button class="tab" data-tab="habits">习惯 · Habits</button><button class="tab" data-tab="budget">预算 · Budget</button></nav>
+<main class="panel" id="panel"></main>
+<div class="foot">Mochi Day · 数据保存在本设备浏览器中 · 兔兔图片来自 Pexels / Kanashi</div>
+</div>
+<script>
+const KEY='mochi-day-v1';
+let data=JSON.parse(localStorage.getItem(KEY)||'{"tasks":[],"events":[],"habits":[],"expenses":[]}');
+let tab='todo';
+const $=s=>document.querySelector(s);
+function save(){localStorage.setItem(KEY,JSON.stringify(data));render();updateStats()}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function dateKey(){return new Date().toISOString().slice(0,10)}
+function updateStats(){let done=data.tasks.filter(t=>t.done).length;$('#taskStat').textContent=`${done} / ${data.tasks.length}`;let hc=data.habits.filter(h=>h.days.includes(dateKey())).length;$('#habitStat').textContent=`${hc} / ${data.habits.length}`;let sum=data.expenses.filter(e=>e.date===dateKey()).reduce((a,e)=>a+e.amount,0);$('#spendStat').textContent='$'+sum.toFixed(2)}
+function render(){
+ const p=$('#panel');
+ if(tab==='todo'){p.innerHTML=`<div class="panelhead"><h3>今日待办</h3><span class="hint">完成一件，就给自己一个小小的赞</span></div><form class="addrow" id="taskForm"><input id="taskInput" maxlength="100" placeholder="今天想完成什么呢？" required><button class="primary">添加</button></form><div class="list">${data.tasks.length?data.tasks.map(t=>`<div class="item ${t.done?'done':''}"><input type="checkbox" ${t.done?'checked':''} data-check="${t.id}"><span class="txt">${esc(t.text)}</span><button class="del" data-del="${t.id}" aria-label="删除">×</button></div>`).join(''):`<div class="empty">还没有待办事项～写下第一件小事吧 🌸</div>`}</div>`;
+ $('#taskForm').onsubmit=e=>{e.preventDefault();let v=$('#taskInput').value.trim();if(v){data.tasks.unshift({id:crypto.randomUUID(),text:v,done:false});save()}}}
+ if(tab==='countdown'){p.innerHTML=`<div class="panelhead"><h3>重要日子</h3><span class="hint">把期待收藏起来</span></div><form class="formrow" id="eventForm"><input id="eventName" placeholder="日子名称，例如：生日" maxlength="60" required><input id="eventDate" type="date" required><button class="primary">收藏</button></form><div class="cards">${data.events.length?data.events.map(e=>{let diff=Math.ceil((new Date(e.date+'T00:00:00')-new Date(dateKey()+'T00:00:00'))/86400000);return `<div class="mini"><h4>${esc(e.name)}</h4><div class="count">${diff<0?'已过去 '+Math.abs(diff)+' 天':diff===0?'就是今天！':'还有 '+diff+' 天'}</div><small>${e.date}</small><button class="del" data-evdel="${e.id}" style="float:right">×</button></div>`}).join(''):`<div class="empty">还没有收藏的日子～比如生日、旅行、考试 ✨</div>`}</div>`;
+ $('#eventForm').onsubmit=e=>{e.preventDefault();data.events.push({id:crypto.randomUUID(),name:$('#eventName').value.trim(),date:$('#eventDate').value});save()}}
+ if(tab==='habits'){p.innerHTML=`<div class="panelhead"><h3>小小习惯</h3><span class="hint">每天一点点就很厉害</span></div><form class="addrow" id="habitForm"><input id="habitInput" maxlength="50" placeholder="想养成什么习惯？例如：喝水" required><button class="primary">添加</button></form><div class="list">${data.habits.length?data.habits.map(h=>{let checked=h.days.includes(dateKey());return `<div class="item habit"><div><div class="txt">${esc(h.name)}</div><div class="streak">累计打卡 ${h.days.length} 天</div></div><button class="${checked?'checked':''}" data-habit="${h.id}">${checked?'今日已完成 ✓':'打卡 +1'}</button><button class="del" data-hdel="${h.id}">×</button></div>`}).join(''):`<div class="empty">添加一个小习惯，陪自己慢慢成长 🌿</div>`}</div>`;
+ $('#habitForm').onsubmit=e=>{e.preventDefault();data.habits.push({id:crypto.randomUUID(),name:$('#habitInput').value.trim(),days:[]});save()}}
+ if(tab==='budget'){let total=data.expenses.filter(e=>e.date===dateKey()).reduce((a,e)=>a+e.amount,0);p.innerHTML=`<div class="panelhead"><h3>今日小账本</h3><span class="hint">记一笔，不责备自己</span></div><div class="budgettotal"><small>今天一共花了</small><strong>$${total.toFixed(2)}</strong></div><form class="formrow" id="expenseForm"><input id="expenseName" placeholder="买了什么？" maxlength="60" required><input id="expenseAmount" type="number" min="0.01" step="0.01" placeholder="金额 ($)" required><button class="primary">记账</button></form><div>${data.expenses.length?data.expenses.slice().reverse().map(x=>`<div class="expense"><span>${esc(x.name)} <small>· ${x.date}</small></span><span>$${x.amount.toFixed(2)} <button class="del" data-xdel="${x.id}">×</button></span></div>`).join(''):`<div class="empty">今天还没有记录～</div>`}</div>`;
+ $('#expenseForm').onsubmit=e=>{e.preventDefault();data.expenses.push({id:crypto.randomUUID(),name:$('#expenseName').value.trim(),amount:parseFloat($('#expenseAmount').value),date:dateKey()});save()}}
+}
+document.addEventListener('click',e=>{
+ const t=e.target;
+ if(t.dataset.tab){tab=t.dataset.tab;document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x.dataset.tab===tab));render()}
+ if(t.dataset.del){data.tasks=data.tasks.filter(x=>x.id!==t.dataset.del);save()}
+ if(t.dataset.evdel){data.events=data.events.filter(x=>x.id!==t.dataset.evdel);save()}
+ if(t.dataset.hdel){data.habits=data.habits.filter(x=>x.id!==t.dataset.hdel);save()}
+ if(t.dataset.habit){let h=data.habits.find(x=>x.id===t.dataset.habit);let d=dateKey();h.days=h.days.includes(d)?h.days.filter(x=>x!==d):[...h.days,d];save()}
+ if(t.dataset.xdel){data.expenses=data.expenses.filter(x=>x.id!==t.dataset.xdel);save()}
+});
+document.addEventListener('change',e=>{if(e.target.dataset.check){let task=data.tasks.find(x=>x.id===e.target.dataset.check);task.done=e.target.checked;save()}});
+const now=new Date();$('#today').textContent=now.toLocaleDateString('zh-CN',{year:'numeric',month:'long',day:'numeric',weekday:'long'});render();updateStats();
+</script>
+</body></html>
